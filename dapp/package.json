@@ -27,7 +27,7 @@
   "devDependencies": {
     "@web3-storage/w3cli": "^7.9.1",
     "dotenv": "^16.4.7",
-    "glob": "^11.0.0",
+    "glob": "^13.0.6",
     "prettier": "^3.4.2",
     "prettier-plugin-astro": "^0.14.1"
   },
